@@ -2,5 +2,7 @@
   "name": "eBay Customer Feedback",
   "description": "Mobile-first customer feedback form for eBay shopping experiences.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
